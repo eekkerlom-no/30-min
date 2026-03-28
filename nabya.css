@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main {
+    width: 1440px;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #EEBA9C;
+    margin: 100px auto;
+}
+img {
+    width: 100%;
+}
+.hear {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1167px;
+}
+.logd {
+    width: 286.5px;
+    height: 78px;
+}
+.hul {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 50px;
+    margin-right: -250px;
+}
+.hli {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 24px;
+    color: #446381;
+    list-style: none;
+}
+.but-h {
+    width: 180px;
+    height: 50px;
+    border: none;
+    border-radius: 25px;
+    background-color: #7367BE;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 24px;
+    text-align: center;
+    color: #FFFFFF;
+}
+.n1 {
+    display: flex;
+    justify-content: space-between;
+    width: 1167px;
+    height: 617px;
+    margin-top: 54px;
+}
+.ps1 {
+    font-weight: 500;
+    font-size: 23px;
+    line-height: 24px;
+    color: #446381;
+}
+.hs1 {
+    font-weight: 700;
+    font-size: 68px;
+    line-height: 75px;
+    color: #446381;  
+    margin: 26px 0 31px;
+}
+.sp1 {
+    font-weight: 500;
+    font-size: 58px;
+    color: #e56b6f;
+}
+.dol {
+    font-size: 58px;
+}
+.ps2 {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 29px;
+    color: #826F8C;
+    margin-bottom: 36px;
+}
+.but-1 {
+    width: 207px;
+    height: 50px;
+    border: none;
+    border-radius: 25px;
+    background-color: #6E6CC1;
+    color: white;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 24px;
+    text-align: center;
+}
+.n2 {
+    display: flex;
+    justify-content: space-between;
+    width: 1167px;
+    height: 586.8px;
+    margin-top: 54px;
+    margin-top: 52px;
+}
+.hs2 {
+    font-weight: 700;
+    font-size: 68px;
+    line-height: 75px;
+    color: #EB8382;
+    margin: 30px 0 25px;
+}
+.ps3 {
+    font-weight: 500;
+    font-size: 23px;
+    line-height: 24px;
+    color: #446381;
+}
+.ps4 {
+    font-size: 18px;
+    line-height: 29px;
+    font-weight: 500;
+    color: #826F8C;
+    margin-bottom: 29px;
+}
+.but-2 {
+    width: 207px;
+    height: 49.81718444824219px;
+    background-color: #6E6CC1;
+    color: white;
+    border-radius: 25px;
+    border: none;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 24px;
+    text-align: center;
+}
